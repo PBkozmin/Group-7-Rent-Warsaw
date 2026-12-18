@@ -1,0 +1,16 @@
+{
+  "network": "Dense(16, relu) -> Dense(8, relu) -> Dense(1); loss mse, metric mae; Adam lr=0.01",
+  "epochs": 200,
+  "target": "total monthly cost (PLN)",
+  "test_rows": 30,
+  "keras_test_mae": 767.2,
+  "linear_regression_test_mae": 705.9,
+  "mlp_test_mae": 679.6,
+  "baseline_test_mae": 1388.7,
+  "best_sklearn_model": "MLP regressor",
+  "best_sklearn_test_mae": 679.6,
+  "keras_better": false,
+  "best_val_epoch": 18,
+  "final_train_loss": 0.3086,
+  "final_val_loss": 0.4147
+}
