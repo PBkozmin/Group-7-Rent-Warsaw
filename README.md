@@ -1,7 +1,8 @@
 # Renting a flat in Warsaw - how much for what?
 
 
-**Authors: Mateusz, Piotr, Filip
+**Authors: Mateusz, Piotr, Filip**
+**Website:** https://twoj-adres.streamlit.app
 
 ---
 
@@ -36,7 +37,7 @@
 | `data/metro_check.csv` | One row per offer: the metro text from the ad, an automatic suggestion (`propozycja_z_opisu`) and our own check `metro_10min` (1 = metro station within a 10-minute walk, 0 = not), filled from the map. |
 | `data/offers_clean.csv` | The cleaned data (made by `python tools.py`). |
 
-**How we collected it:** we searched otodom.pl → *Wynajem → Mieszkania → Warszawa → [district]*, sorted by the newest offers, and copied the first 30 real offers per district into a spreadsheet (no web scraper - the website does not allow it). We skipped rooms for rent and duplicate ads of the same flat. *(Check that this sentence matches what you really did.)*
+**How we collected it:** we searched otodom.pl → *Wynajem → Mieszkania → Warszawa → [district]*, sorted by the newest offers, and copied the first 30 real offers per district into a spreadsheet (no web scraper - the website does not allow it). We skipped rooms for rent and duplicate ads of the same flat.
 
 **Minimum from the brief:** 100 offers, 4 districts → we have **120 offers in 4 districts**.
 
