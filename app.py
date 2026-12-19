@@ -69,8 +69,7 @@ def one_flat(district, m2, rooms, floor, metro, furnished):
 
 st.title("🏠 Renting a flat in Warsaw - how much for what?")
 st.markdown(f"**Authors:** {', '.join(AUTHORS)}")
-st.caption("Final project, Introduction to Python and Machine Learning - Topic 7. "
-           "Data: our own sample of rental offers from otodom.pl, collected on 11.12.2026.")
+
 
 # 1. Our question
 
@@ -358,4 +357,3 @@ the standard of the flat.
 """)
 
 st.divider()
-st.caption(f"Made by {', '.join(AUTHORS)} · Code and data on GitHub · Built with Python, pandas, scikit-learn, SciPy, matplotlib and Streamlit.")
