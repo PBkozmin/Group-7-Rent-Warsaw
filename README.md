@@ -3,7 +3,7 @@
 
 **Authors: Mateusz, Piotr, Filip**
 
-**Website:** [https://twoj-adres.streamlit.app](https://group-7-rent-warsaw-p7are3rt7kcy7fzfp234ah.streamlit.app/)
+**Website:** [Renting a flat in Warsaw - final project](https://group-7-rent-warsaw-p7are3rt7kcy7fzfp234ah.streamlit.app/)
 
 ---
 
