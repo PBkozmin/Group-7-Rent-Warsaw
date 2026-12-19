@@ -20,7 +20,7 @@ from sklearn.metrics import mean_absolute_error
 import tools
 
 
-AUTHORS = ["[Mateusz]", "[Piotr]", "[Filip]"]
+AUTHORS = ["Mateusz", "Piotr", "Filip"]
 
 st.set_page_config(page_title="Renting a flat in Warsaw", page_icon="🏠", layout="wide")
 
