@@ -1,8 +1,7 @@
 # Renting a flat in Warsaw - how much for what?
 
-Final project, *Introduction to Python and Machine Learning* - **Topic 7** (group 7).
 
-**Authors (first names only):** Mateusz, Piotr, Filip
+**Authors: Mateusz, Piotr, Filip
 
 ---
 
@@ -23,11 +22,9 @@ Final project, *Introduction to Python and Machine Learning* - **Topic 7** (grou
 
 | Member | Main parts |
 |---|---|
-| [First name 1] | data collection (Mokotów, Wola), `load_data()` cleaning in `tools.py`, presentation part 1-2 |
-| [First name 2] | data collection (Praga-Południe), metro check, charts + statistical tests, presentation part 3-4 |
-| [First name 3] | data collection (Ursynów), models + "Try it yourself", `keras_part.ipynb`, presentation part 5-6 |
-
-*(Change this table so it says what each of you really did.)*
+| Filip | data collection (Mokotów, Wola), `load_data()` cleaning in `tools.py`, presentation part 1-2 |
+| Mateusz | data collection (Praga-Południe), metro check, charts + statistical tests, presentation part 3-4 |
+| Piotr | data collection (Ursynów), models + "Try it yourself", `keras_part.ipynb`, presentation part 5-6 |
 
 ---
 
@@ -60,7 +57,7 @@ Final project, *Introduction to Python and Machine Learning* - **Topic 7** (grou
 
 ---
 
-## Results (short)
+## Results 
 
 - **ANOVA:** the price per m² is different between districts (p < 0.001). Wola is the most expensive, Ursynów the cheapest per m².
 - **t-test:** no difference between flats near the metro and the others (p ≈ 0.6) → hypothesis 3 not supported (see the website, section 6).
@@ -71,9 +68,9 @@ Final project, *Introduction to Python and Machine Learning* - **Topic 7** (grou
 ## Files
 
 ```
-app.py              # the website (Streamlit)
-tools.py            # load_data(), cleaning helpers, the train/test split, the models
-keras_part.ipynb    # part I: the Keras network (runs on our computer / Colab only)
+app.py              # the website 
+tools.py            # load_data(), cleaning, the train/test split, the models
+keras_part.ipynb    # part I: the Keras network 
 requirements.txt    # packages for Streamlit Cloud (NOT tensorflow)
 README.md
 data/               # raw_offers.csv, metro_check.csv, offers_clean.csv
@@ -95,4 +92,4 @@ share.streamlit.io → Sign in with GitHub → Create app → this repository, b
 
 ## AI tools
 
-We used AI assistants (Claude) to help write code and text. We checked and can explain every line; section 6 of the website says what the AI got wrong.
+We used AI assistants (Claude) to help write code and text. We checked and can explain every line.
