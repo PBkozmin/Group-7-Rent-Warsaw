@@ -19,17 +19,15 @@ from sklearn.metrics import mean_absolute_error
 
 import tools
 
-# ---------------------------------------------------------------------------
-# AUTHORS - first names only (the website is public).  <-- CHANGE THESE 3 NAMES
-# ---------------------------------------------------------------------------
-AUTHORS = ["[First name 1]", "[First name 2]", "[First name 3]"]
+
+AUTHORS = ["[Mateusz]", "[Piotr]", "[Filip]"]
 
 st.set_page_config(page_title="Renting a flat in Warsaw", page_icon="🏠", layout="wide")
 
 
-# ---------------------------------------------------------------------------
-# Data and models (cached: computed once, not on every click)
-# ---------------------------------------------------------------------------
+
+# Data and models
+
 @st.cache_data
 def get_data():
     return tools.load_data()
@@ -66,17 +64,16 @@ def one_flat(district, m2, rooms, floor, metro, furnished):
     return tools.make_features(row)
 
 
-# ---------------------------------------------------------------------------
+
 # Header
-# ---------------------------------------------------------------------------
+
 st.title("🏠 Renting a flat in Warsaw - how much for what?")
 st.markdown(f"**Authors:** {', '.join(AUTHORS)}")
 st.caption("Final project, Introduction to Python and Machine Learning - Topic 7. "
            "Data: our own sample of rental offers from otodom.pl, collected on 11.12.2026.")
 
-# ---------------------------------------------------------------------------
 # 1. Our question
-# ---------------------------------------------------------------------------
+
 st.header("1. Our question")
 st.markdown("""
 **Question:** what makes the rent of a flat in Warsaw higher - size, district, rooms, floor or distance to the metro?
@@ -91,9 +88,9 @@ with the extra costs (czynsz administracyjny), some without, and every agency sa
 3. A flat within **10 minutes' walk of the metro** has a **higher** price per m².
 """)
 
-# ---------------------------------------------------------------------------
+
 # 2. Our data
-# ---------------------------------------------------------------------------
+
 st.header("2. Our data")
 c1, c2, c3, c4 = st.columns(4)
 c1.metric("Offers", len(df))
@@ -124,9 +121,9 @@ with st.expander("Show the clean data"):
     st.dataframe(df.drop(columns=["extra_costs_filled", "extra_costs_wrong"]), width="stretch")
     st.caption("metro_source tells where the metro value comes from: map check, ad text or not stated.")
 
-# ---------------------------------------------------------------------------
+
 # 3. What the data shows
-# ---------------------------------------------------------------------------
+
 st.header("3. What the data shows")
 
 st.subheader("Descriptive statistics")
@@ -217,9 +214,9 @@ st.markdown(f"""
 **Test 3 - correlation of size and total cost:** r = {r:.2f}, p = {r_p:.1e}. Bigger flats cost more - a strong, real relationship.
 """)
 
-# ---------------------------------------------------------------------------
+
 # 4. Our model
-# ---------------------------------------------------------------------------
+
 st.header("4. Our model")
 st.markdown(f"""
 **What we predict:** the total monthly cost (PLN) from m², rooms, floor, metro within 10 min, furnished and the district.
@@ -277,9 +274,8 @@ with 9 numbers is as good or better, and we can explain each of its numbers. Mor
 else:
     st.info("Run keras_part.ipynb to create results/keras_results.json and results/keras_learning_curve.png.")
 
-# ---------------------------------------------------------------------------
 # 5. Try it yourself
-# ---------------------------------------------------------------------------
+
 st.header("5. Try it yourself")
 st.markdown("Describe a flat and our model estimates the fair **total monthly cost** (rent + extra costs).")
 c1, c2, c3 = st.columns(3)
@@ -327,9 +323,9 @@ st.markdown(f"For **{budget} PLN** you get the most space in **{top['district']}
             f"(with {t_rooms} room(s), floor {t_floor}, {'near' if t_metro else 'not near'} the metro, "
             f"{'furnished' if t_furnished else 'not furnished'} - change them above).")
 
-# ---------------------------------------------------------------------------
+
 # 6. Is our result real?
-# ---------------------------------------------------------------------------
+
 st.header("6. Is our result real?")
 metro_coef = float(coef.loc[coef["feature"] == "metro_10min", "PLN per unit"].iloc[0])
 ursynow = df[df["district"] == "Ursynów"].groupby("metro_10min")["price_per_m2"].mean()
